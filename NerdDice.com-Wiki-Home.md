@@ -9,5 +9,5 @@ We encourage you to [code along](https://github.com/statelesscode/nerd_dice_dot_
 ## Contributing
 We welcome contributions to our documentation and Wiki in addition to code contributions. See our [contribution guidelines](https://github.com/statelesscode/nerd_dice_dot_com/blob/main/CONTRIBUTING.md) for more information.
 
-## User Experience Research
-TODO: Link to the User Experience Research content once created. 
+## User Experience and Market Research
+A very important part of managing a software project is ensuring that your application is usable and meets user needs. See our [User Experience and Market Research](User-Experience-Market-Research) page for more information.
