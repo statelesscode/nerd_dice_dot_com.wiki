@@ -27,6 +27,7 @@ Invite the user to screen-share and demo how they use digital tools or even penc
 - Do you play online, in-person or a mix?
   - Does your use of digital tools vary based on whether you play in-person?
   - If you play online, what do you use for teleconferencing (audio, video, both?)
+  - What devices (computer, phone, tablet, other) do you typically use for role-playing games?
   - Do you roll physical dice or use digital tools to roll dice (or does it vary)?
 
 ## Non-role specific habits
