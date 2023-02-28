@@ -7,6 +7,9 @@ Thank you for your interest in participating in our Table-Top Role-playing User 
 ### Promotion of Content or Projects
 We appreciate your time and effort to participate in this interview. As a small token of our appreciation, we want to make sure you get the opportunity to promote any projects or content you care about, whether they're yours or someone else's.
 
+### Custom Spell and/or Magic Item in Your Honor
+All of the participants in user experience interviews will get a custom homebrew spell and/or magic item named after them added to the test fixtures for the project (when we get to the point of designing spell and magic item objects). We will collaborate offline after the interview to produce your items.
+
 ### Purpose
 The primary goal of these interviews is to understand you. The questions below are provided primarily to get you thinking about what you want to discuss or demo. I want you feel empowered to take the conversation in another direction if you want. 
 
