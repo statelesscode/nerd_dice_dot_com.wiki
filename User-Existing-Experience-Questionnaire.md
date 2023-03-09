@@ -67,6 +67,7 @@ Invite the user to screen-share and demo how they use digital tools or even penc
   - Where are some good resources that you borrow from to help you with your GMing?  
 - Do you ever "fudge" rolls? If digital, how do you handle it?
 - Do you use mood music or multimedia in any of your sessions?
+- How do you schedule gaming sessions?
 
 ## Gaps and Wish list
 - What, if any, are the features that are missing from your digital tool set that you wish you had?
