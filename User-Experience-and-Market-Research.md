@@ -4,7 +4,7 @@
 Mike knows a lot about the subject matter of tabletop role-playing, but we want to design our application so that it provides value to a wider audience. Web usage habits are highly subjective, and you need to get "outside of yourself" to see how other users might approach things. 
 
 ### User Experience and Market Research Interviews 
-One of the ways we can learn about our users is to conduct user experience interviews. This helps you get outside of yourself and learn how other people think, feel, and interact with products. See our evolving [User Existing Experience Questionnaire](User-Existing-Experience-Questionnaire) for a list of sample questions we might ask in a user interview.
+One of the ways we can learn about our users is to conduct user experience interviews. This helps you get outside of yourself and learn how other people think, feel, and interact with products. See our evolving [User Existing Experience Questionnaire](User-Existing-Experience-Questionnaire) and [Usability Research Test Script](Usability-Research-Test-Script) for a list of sample questions we might ask in a user interview.
 
 ## Do the Research Even if You're Not an Expert
 You don't have to be a user experience expert in order to conduct a user experience interview. The goal is to try to ask questions and determine the real needs of your users. "It's not rocket surgery™" -[Steve Krug](https://en.wikipedia.org/wiki/Steve_Krug)
