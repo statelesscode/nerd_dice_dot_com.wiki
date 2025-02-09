@@ -1,0 +1,10 @@
+# Data Model
+The entity diagram for the tentative data model for the NerdDice.com project can be found below. There were two videos \([part 1](https://youtu.be/ZL-dvU0N3f8), [part 2](https://youtu.be/8ulrlwXxDrc)\) in the series on the development of the data model and a video on exporting the diagram for use in this Wiki page.
+
+## Notes and call-outs on the data model
+* In the nature of table-top role-playing there are a lot of different kinds of objects that can have similar relationships \(you can be proficient in a language, a tool, a weapon, etc.\) which lends itself to a fair number of polymorphic and potentially nested polymorphic relationships. As we learn from developing the app, we might learn that structuring the data that way isn't the best tactical solution for the    application in terms of performance, maintainability, and usability.
+* Some tables \(like characters, in particular\) will have relationships with quite a few other tables. There might be times when for performance reasons we might need to write values derived from relationships with other tables in the characters table itself even if it violates perfect relational database design. The assumption will be to follow the correct table design unless forced to make concessions.
+* The current version of the Entity Diagram \([0.1.0](https://github.com/statelesscode/statelesscode/blob/main/assets/nerd_dice_dot_com/data_model/Entity_Model_0-1.xml)\) does not deal with authorization considerations yet. Many tables will contain an owner_id and a privacy/sharing status so that one user can't modify another user's content without permission.
+
+## Entity Diagram
+![NerdDice.com entity diagram version 0.1.0](https://github.com/statelesscode/statelesscode/blob/main/assets/nerd_dice_dot_com/data_model/Entity_Model_0-1.drawio.svg)  
