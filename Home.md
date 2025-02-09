@@ -12,3 +12,6 @@ We welcome contributions to our documentation and Wiki in addition to code contr
 ## User Experience and Market Research
 A very important part of managing a software project is ensuring that your application is usable and meets user needs. See our [User Experience and Market Research](User-Experience-and-Market-Research) page for more information.
 
+## Data Model
+See our [Data Model](../Data-Model) page.
+
